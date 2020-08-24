@@ -1,3 +1,6 @@
 Welcome to the Utility wiki!
 
+command-line encoder tools only
+with foobar2000
+指令式 音訊編碼器 工具 可用於 foobar2000
 "command-line":https://github.com/sheaahhoi1/Utility/raw/master/command-line%20encoder%20tools%20only.rar
